@@ -1,8 +1,8 @@
 class Solution {
     List<List<Integer>> ans=new ArrayList<>();
     public List<List<Integer>> permute(int[] nums) {
-       
-        backtrack(nums,0);
+       ArrayList<Integer> path=new ArrayList<>();
+        backtrack(nums,0,path);
         return ans;
     }
     public void swap(int[] nums,int left,int right){
@@ -10,18 +10,17 @@ class Solution {
         nums[left]=nums[right];
         nums[right]=temp;
     }
-    public void backtrack(int[] nums,int index){
+    public void backtrack(int[] nums,int index,ArrayList<Integer> path){
         if(index==nums.length){
-             List<Integer> path=new ArrayList<>();
-             for(int num:nums){
-                path.add(num);
-             }
-            ans.add(path);
+             
+            ans.add(new ArrayList<>(path));
             return;
         }
         for(int i=index;i<nums.length;i++){
             swap(nums,index,i);
-            backtrack(nums,index+1);
+            path.add(nums[index]);
+            backtrack(nums,index+1,path);
+            path.remove(path.size()-1);
              swap(nums,index,i);
         }
     }
