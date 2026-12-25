@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Umesh770/DSA-Question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Umesh770/DSA-Question/tree/master/0134-gas-station) |
 | [0152-maximum-product-subarray](https://github.com/Umesh770/DSA-Question/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/Umesh770/DSA-Question/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Umesh770/DSA-Question/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Umesh770/DSA-Question/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Umesh770/DSA-Question/tree/master/0200-number-of-islands) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Umesh770/DSA-Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/Umesh770/DSA-Question/tree/master/0169-majority-element) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Umesh770/DSA-Question/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Umesh770/DSA-Question/tree/master/0049-group-anagrams) |
 | [0133-clone-graph](https://github.com/Umesh770/DSA-Question/tree/master/0133-clone-graph) |
+| [0169-majority-element](https://github.com/Umesh770/DSA-Question/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/Umesh770/DSA-Question/tree/master/0187-repeated-dna-sequences) |
 | [0560-subarray-sum-equals-k](https://github.com/Umesh770/DSA-Question/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Umesh770/DSA-Question/tree/master/0567-permutation-in-string) |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Umesh770/DSA-Question/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Umesh770/DSA-Question/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Umesh770/DSA-Question/tree/master/0056-merge-intervals) |
+| [0169-majority-element](https://github.com/Umesh770/DSA-Question/tree/master/0169-majority-element) |
 | [0435-non-overlapping-intervals](https://github.com/Umesh770/DSA-Question/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Umesh770/DSA-Question/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Umesh770/DSA-Question/tree/master/0646-maximum-length-of-pair-chain) |
@@ -404,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Umesh770/DSA-Question/tree/master/0169-majority-element) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Umesh770/DSA-Question/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Simulation
 |  |
@@ -490,4 +495,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Umesh770/DSA-Question/tree/master/0416-partition-equal-subset-sum) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Umesh770/DSA-Question/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
