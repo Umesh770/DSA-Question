@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Umesh770/DSA-Question/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/Umesh770/DSA-Question/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Umesh770/DSA-Question/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Umesh770/DSA-Question/tree/master/0189-rotate-array) |
